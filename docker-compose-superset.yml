@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  superset:
+    build:
+      context: .
+      dockerfile: Dockerfile.superset
+    container_name: superset
+    restart: always
+    environment:
+      SUPERSET_SECRET_KEY: mysecretkey123
+      SUPERSET_ADMIN_USERNAME: zinth1810
+      SUPERSET_ADMIN_PASSWORD: zinth1810
+      SUPERSET_ADMIN_FIRST_NAME: Superset
+      SUPERSET_ADMIN_LAST_NAME: User
+      SUPERSET_ADMIN_EMAIL: zinth@local.com
+    ports:
+      - "8088:8088"
